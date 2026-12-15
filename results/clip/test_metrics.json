@@ -1,0 +1,18 @@
+{
+  "model": "clip",
+  "embedding_dim": 512,
+  "parameters": 2052,
+  "best_epoch": 47,
+  "val_accuracy": 0.6818181818181818,
+  "test_accuracy": 0.4791666666666667,
+  "precision_macro": 0.5149350649350649,
+  "recall_macro": 0.4791666666666667,
+  "f1_macro": 0.4842359521993389,
+  "top3_accuracy": 0.9166666865348816,
+  "test_loss": 0.9874032139778137,
+  "correct": 23,
+  "test_samples": 48,
+  "extraction_seconds": 106.81,
+  "seconds_per_video": 0.35603333333333337,
+  "peak_vram_gib": 0.48
+}

@@ -1,0 +1,10 @@
+{
+  "model": "resnet",
+  "best_epoch": 46,
+  "best_val_accuracy": 0.5681818181818182,
+  "best_val_loss": 1.0923986760052768,
+  "epochs": 50,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "seed": 42
+}

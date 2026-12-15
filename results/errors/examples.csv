@@ -1,0 +1,9 @@
+video_id,true_class,resnet,clip,siglip,dinov2,errors
+-w9pmvgemng,Gardening,Landscaping and Outdoor Building,Landscaping and Outdoor Building,Landscaping and Outdoor Building,Landscaping and Outdoor Building,4
+-wBSOFGLuTI,Gardening,Home Improvements and Repairs,Landscaping and Outdoor Building,Landscaping and Outdoor Building,Landscaping and Outdoor Building,4
+0uhXb8KA1n0,Home Improvements and Repairs,Landscaping and Outdoor Building,Landscaping and Outdoor Building,Landscaping and Outdoor Building,Landscaping and Outdoor Building,4
+1ouphNU5Iyo,Home Improvements and Repairs,Housekeeping,Housekeeping,Housekeeping,Housekeeping,4
+-xOv_x4ETK0,Housekeeping,Landscaping and Outdoor Building,Landscaping and Outdoor Building,Landscaping and Outdoor Building,Landscaping and Outdoor Building,4
+0XiT44uiMoI,Housekeeping,Home Improvements and Repairs,Home Improvements and Repairs,Home Improvements and Repairs,Landscaping and Outdoor Building,4
+-D_SmGB352M,Landscaping and Outdoor Building,Home Improvements and Repairs,Home Improvements and Repairs,Home Improvements and Repairs,Housekeeping,4
+-m6EURNNwcQ,Landscaping and Outdoor Building,Housekeeping,Housekeeping,Housekeeping,Housekeeping,4

@@ -1,0 +1,10 @@
+{
+  "model": "siglip",
+  "best_epoch": 36,
+  "best_val_accuracy": 0.7045454545454546,
+  "best_val_loss": 0.8698534748770974,
+  "epochs": 50,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "seed": 42
+}

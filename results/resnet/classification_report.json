@@ -1,0 +1,39 @@
+{
+  "Gardening": {
+    "precision": 0.5,
+    "recall": 0.5833333333333334,
+    "f1-score": 0.5384615384615384,
+    "support": 12.0
+  },
+  "Home Improvements and Repairs": {
+    "precision": 0.375,
+    "recall": 0.5,
+    "f1-score": 0.42857142857142855,
+    "support": 12.0
+  },
+  "Housekeeping": {
+    "precision": 0.2857142857142857,
+    "recall": 0.16666666666666666,
+    "f1-score": 0.21052631578947367,
+    "support": 12.0
+  },
+  "Landscaping and Outdoor Building": {
+    "precision": 0.45454545454545453,
+    "recall": 0.4166666666666667,
+    "f1-score": 0.43478260869565216,
+    "support": 12.0
+  },
+  "accuracy": 0.4166666666666667,
+  "macro avg": {
+    "precision": 0.40381493506493504,
+    "recall": 0.41666666666666674,
+    "f1-score": 0.4030854728795232,
+    "support": 48.0
+  },
+  "weighted avg": {
+    "precision": 0.4038149350649351,
+    "recall": 0.4166666666666667,
+    "f1-score": 0.4030854728795232,
+    "support": 48.0
+  }
+}

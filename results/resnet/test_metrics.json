@@ -1,0 +1,18 @@
+{
+  "model": "resnet",
+  "embedding_dim": 2048,
+  "parameters": 8196,
+  "best_epoch": 46,
+  "val_accuracy": 0.5681818181818182,
+  "test_accuracy": 0.4166666666666667,
+  "precision_macro": 0.40381493506493504,
+  "recall_macro": 0.41666666666666674,
+  "f1_macro": 0.4030854728795232,
+  "top3_accuracy": 0.9166666865348816,
+  "test_loss": 1.3899046182632446,
+  "correct": 20,
+  "test_samples": 48,
+  "extraction_seconds": 60.01,
+  "seconds_per_video": 0.2000333333333333,
+  "peak_vram_gib": 0.33
+}

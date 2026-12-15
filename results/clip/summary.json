@@ -1,0 +1,10 @@
+{
+  "model": "clip",
+  "best_epoch": 47,
+  "best_val_accuracy": 0.6818181818181818,
+  "best_val_loss": 0.8839589032259855,
+  "epochs": 50,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "seed": 42
+}
